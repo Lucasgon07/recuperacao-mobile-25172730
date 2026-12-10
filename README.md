@@ -16,12 +16,12 @@ flutter run -d chrome
 
 ## Link publicado
 
-https://COLE-AQUI-O-LINK.vercel.app
+https://recuperacao-mobile-25172730.vercel.app/
 
 ## Testes
 
 | # | Teste | Resultado esperado | Resultado obtido |
 |---|-------|--------------------|------------------|
-| 1 | Nome vazio e toque em "Consultar previsão" | Mensagem "Informe o nome do operador" e a tela não muda | ESCREVA O QUE VOCÊ VIU |
-| 2 | Nome válido (ex.: "Lucas") | Abre a tela de resultado com "Operador: Lucas" e a lista das 24 horas com valor e unidade | ESCREVA O QUE VOCÊ VIU |
+| 1 | Nome vazio e toque em "Consultar previsão" | Mensagem "Informe o nome do operador" e a tela não muda | Apareceu a mensagem "Informe o nome do operador" e a tela não mudou |
+| 2 | Nome válido (ex.: "Lucas") | Abre a tela de resultado com "Operador: Lucas" e a lista das 24 horas com valor e unidade | Abriu a tela com "Operador: Lucas" e a lista das 24 horas em km/h |
 | 3 | Sem internet (DevTools > Network > Offline) | Mensagem de erro na tela, sem travar | Apareceu a mensagem "Erro ao carregar a previsão..." e o app não travou |
