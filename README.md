@@ -1,16 +1,27 @@
-# recuperacao_mobile_25172730
+# Monitor da Unidade - Previsão de Vento
 
-A new Flutter project.
+App web mobile feito em Flutter que consulta a previsão de vento hora a hora
+(`wind_speed_10m`) de São José dos Campos (latitude -23.18, longitude -45.88)
+usando a API Open-Meteo. O operador informa o nome e consulta as 24 horas do dia,
+para planejar atividades externas como içamento de carga e trabalho em altura.
 
-## Getting Started
+Autor: Lucas Azeredo Gonçalves - RA 25172730
 
-This project is a starting point for a Flutter application.
+## Como executar
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Link publicado
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+https://COLE-AQUI-O-LINK.vercel.app
+
+## Testes
+
+| # | Teste | Resultado esperado | Resultado obtido |
+|---|-------|--------------------|------------------|
+| 1 | Nome vazio e toque em "Consultar previsão" | Mensagem "Informe o nome do operador" e a tela não muda | ESCREVA O QUE VOCÊ VIU |
+| 2 | Nome válido (ex.: "Lucas") | Abre a tela de resultado com "Operador: Lucas" e a lista das 24 horas com valor e unidade | ESCREVA O QUE VOCÊ VIU |
+| 3 | Sem internet (DevTools > Network > Offline) | Mensagem de erro na tela, sem travar | Apareceu a mensagem "Erro ao carregar a previsão..." e o app não travou |
